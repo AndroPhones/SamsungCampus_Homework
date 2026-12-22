@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Учебный вход</string>
+    <string name="title">Вход</string>
+    <string name="login">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="registration">Регистрация пользователя</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="correct">Пароль введён верно</string>
+    <string name="incorrect">Неверный пароль</string>
+    <string name="registered">Зарегистрирован пользователь %1$s</string>
+    <string name="enter_login">Введите логин</string>
+    <string name="enter_password">Введите пароль</string>
+    <string name="tip">Используйте вымышленные данные.</string>
+    <string name="new_user">Неверный пароль. Введите логин и пароль для регистрации.</string>
+</resources>
