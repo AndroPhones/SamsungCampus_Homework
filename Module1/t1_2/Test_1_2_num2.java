@@ -14,4 +14,3 @@ public class Test_1_2_num2 {
         System.out.println(b) ;
     }
 }
-// //Тест из 5 вопросов 1.2 Задача 2

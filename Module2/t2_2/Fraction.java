@@ -37,4 +37,3 @@ public class Fraction {
     }
 }
 
-//Задание 2.2.1

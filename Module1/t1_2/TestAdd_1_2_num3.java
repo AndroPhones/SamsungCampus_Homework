@@ -14,4 +14,3 @@ public class TestAdd_1_2_num3 {
         System.out.println(b) ;
     }
 }
-//Дополнительный Тест из 4 вопросов 1.2 Задача 3

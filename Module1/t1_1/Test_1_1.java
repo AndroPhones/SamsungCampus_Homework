@@ -9,4 +9,3 @@ public class Test_1_1 {
         System.out.println(a + b);
     }
 }
-//Тест 1.1 Задача "A + B"

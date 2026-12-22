@@ -8,4 +8,3 @@ import java.util.Scanner;
             System.out.println(n % 10);
         }
     }
-//Тест из 5 вопросов 1.2 Задача 1

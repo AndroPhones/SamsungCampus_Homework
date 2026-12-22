@@ -8,4 +8,3 @@ public class TestAdd_1_2_num2 {
         System.out.println(n / 10);
     }
 }
-//Дополнительный Тест из 4 вопросов 1.2 Задача 2

@@ -61,4 +61,3 @@ public class Vector2D {
         return this.vX * v.vX + this.vY * v.vY;
     }
 }
-//Тест 2.2 Задание "Vector2D" из 3 частей. В этом файле код взят из последнего (третьего) номера задания 2.2.2 Vector2D
