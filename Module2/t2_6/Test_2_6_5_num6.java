@@ -1,0 +1,14 @@
+class MyClass implements Runnable {
+    public boolean running;
+
+    @Override
+    public void run() {}
+
+    public void start() {
+        running = true;
+    }
+
+    public void stop() {
+        running = false;
+    }
+}
